@@ -6,7 +6,7 @@
   <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,100:0D1117&height=90&section=header&animation=fadeIn" width="100%" alt="" /></picture>
   <picture><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Dustin+Barahona;Ingenier%C3%ADa+en+Sistemas+%E2%80%94+UNAH;Desarrollador+Web+y+M%C3%B3vil" alt="Presentación" /></picture>
 
-  <br />
+
 
   <a href="https://portafoliodustinbarahona.netlify.app"><img src="https://img.shields.io/badge/Portafolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/dustin-barahona-a1869828a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
