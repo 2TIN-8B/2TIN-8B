@@ -1,4 +1,4 @@
-<img src="./banner.png" alt="Dustin Barahona" width="100%" />
+<img src="./banner.jpeg" alt="Dustin Barahona" width="100%" />
 
 <br />
 
