@@ -46,7 +46,7 @@
 <picture><img src="./datos.svg" width="100%" alt="Bases de Datos: Supabase, PostgreSQL, MySQL, Oracle DB, SQL Server, MongoDB" /></picture>
 
 <h3 align="center">CLOUD, DEVOPS Y SISTEMAS OPERATIVOS</h3>
-<picture><img src="./cloud.svg" width="100%" alt="Cloud, DevOps y Sistemas Operativos: AWS, Azure, Docker, Render, Linux, Ubuntu, Kali Linux, Windows Server, Terminal / CLI, PowerShell" /></picture>
+<picture><img src="./cloudd.svg" width="100%" alt="Cloud, DevOps y Sistemas Operativos: AWS, Azure, Docker, Render, Linux, Ubuntu, Kali Linux, Windows Server, Terminal / CLI, PowerShell" /></picture>
 
 <h3 align="center">CONTROL DE VERSIONES Y DESARROLLO</h3>
 <picture><img src="./versiones.svg" width="100%" alt="Control de Versiones y Desarrollo: Git, GitHub, GitHub Actions, Postman, VS Code, Antigravity" /></picture>
