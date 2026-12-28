@@ -33,47 +33,32 @@
 
 <h2 align="center">STACK TECNOLÓGICO</h2>
 
-<div align="center">
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h4>LENGUAJES</h4>
-      <picture><img src="https://skillicons.dev/icons?i=js,ts,java,python,php,cpp&theme=dark" height="42" alt="JavaScript, TypeScript, Java, Python, PHP, C++" /></picture>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h4>FRONTEND Y MÓVIL</h4>
-      <picture><img src="https://skillicons.dev/icons?i=html,css,angular,react&theme=dark" height="42" alt="HTML, CSS, Angular, React" /></picture><br /><br />
-      <picture><img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=white" height="22" alt="React Native" /></picture>
-      <picture><img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" height="22" alt="Expo" /></picture>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h4>BACKEND</h4>
-      <picture><img src="https://skillicons.dev/icons?i=nodejs,express,spring,laravel&theme=dark" height="42" alt="Node.js, Express, Spring Boot, Laravel" /></picture><br /><br />
-      <picture><img src="https://img.shields.io/badge/APIs_REST-FF6C37?style=flat-square" height="22" alt="APIs REST" /></picture>
-      <picture><img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" height="22" alt="JWT" /></picture>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h4>BASES DE DATOS</h4>
-      <picture><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark" height="42" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase" /></picture><br /><br />
-      <picture><img src="https://img.shields.io/badge/Oracle_DB-C74634?style=flat-square" height="22" alt="Oracle DB" /></picture>
-      <picture><img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" height="22" alt="SQL Server" /></picture>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h4>CLOUD Y REDES</h4>
-      <picture><img src="https://skillicons.dev/icons?i=aws,docker&theme=dark" height="42" alt="AWS, Docker" /></picture><br /><br />
-      <picture><img src="https://img.shields.io/badge/Cisco_CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white" height="22" alt="Cisco CCNA" /></picture>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h4>DISEÑO Y HERRAMIENTAS</h4>
-      <picture><img src="https://skillicons.dev/icons?i=figma,git,github,postman,vscode&theme=dark" height="42" alt="Figma, Git, GitHub, Postman, VS Code" /></picture>
-    </td>
-  </tr>
-</table>
-</div>
+<h3 align="center">LENGUAJES</h3>
+<picture><img src="./lenguajes.svg" width="100%" alt="Lenguajes: JavaScript, TypeScript, Java, PHP, C++, Python" /></picture>
+
+<h3 align="center">FRONTEND Y MÓVIL</h3>
+<picture><img src="./frontend.svg" width="100%" alt="Frontend y Móvil: Angular, React, Next.js, React Native, Expo SDK 54, Expo Router, Astro, HTML5, CSS3, Bootstrap, Tailwind CSS, Skeleton, Context API" /></picture>
+
+<h3 align="center">BACKEND, APIS Y SEGURIDAD</h3>
+<picture><img src="./backend.svg" width="100%" alt="Backend, APIs y Seguridad: Node.js, Express, FastAPI, Django, Spring Boot, Laravel, .NET, APIs REST, Brevo, JWT, bcrypt, CORS, dotenv" /></picture>
+
+<h3 align="center">BASES DE DATOS</h3>
+<picture><img src="./datos.svg" width="100%" alt="Bases de Datos: Supabase, PostgreSQL, MySQL, Oracle DB, SQL Server, MongoDB" /></picture>
+
+<h3 align="center">CLOUD, DEVOPS Y SISTEMAS</h3>
+<picture><img src="./cloud.svg" width="100%" alt="Cloud, DevOps y Sistemas: AWS, Docker, Render, Linux, Ubuntu, Kali Linux, Windows Server, Terminal / CLI, PowerShell" /></picture>
+
+<h3 align="center">CONTROL DE VERSIONES Y DESARROLLO</h3>
+<picture><img src="./versiones.svg" width="100%" alt="Control de Versiones y Desarrollo: Git, GitHub, GitHub Actions, Postman, VS Code, Antigravity" /></picture>
+
+<h3 align="center">DISEÑO, OFIMÁTICA Y PRODUCTIVIDAD</h3>
+<picture><img src="./diseno.svg" width="100%" alt="Diseño, Ofimática y Productividad: Figma, Photoshop, Canva, AutoCAD, Miro, Notion, Slack, Trello, Zotero, Google Analytics, Word Avanzado, Excel Avanzado" /></picture>
+
+<h3 align="center">INTELIGENCIA ARTIFICIAL</h3>
+<picture><img src="./ia.svg" width="100%" alt="Inteligencia Artificial: Claude, Gemini, ChatGPT" /></picture>
+
+<h3 align="center">REDES E INFRAESTRUCTURA</h3>
+<picture><img src="./redes.svg" width="100%" alt="Redes e Infraestructura: ZeroTier, Packet Tracer, Cisco CCNA, VLANs, RSTP, HSRP, Port-channel, OSPF, NAT, ACLs" /></picture>
 
 <picture><img src="./divider.svg" width="100%" alt="" /></picture>
 
